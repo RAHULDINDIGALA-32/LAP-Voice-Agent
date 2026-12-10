@@ -1,0 +1,8 @@
+assistant: Hello, am I speaking with Tanmay Bhat
+user:  yeah this is tanmay bhatt
+assistant:  Thank you, Tanmay. I’m Rahul, an AI assistant calling on behalf of Aangan Capital. It’s currently quite late, so I apologise, and can arrange a callback during the day. What time would suit you?
+user:  you can call back tomorrow at nine thirty or nine thirty am
+assistant:  Thank you, Tanmay. I’ll arrange a callback tomorrow, Saturday, December twelfth, at nine thirty AM. Have a good night. 
+
+user:  yeah thank you
+assistant: Goodbye, Tanmay.
