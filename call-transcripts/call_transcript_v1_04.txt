@@ -1,0 +1,19 @@
+assistant: Hello, am I speaking with Tanmay Bhat
+user:  yeah i am Tanmay Bhat
+assistant:  Thanks for confirming, Tanmay. I’m Rahul, an AI assistant calling on behalf of Aangan Capital; you have a pre-approved Loan Against Property offer of up to seventy-five lakh rupees, subject to verification. Do you have a minute for a few quick questions?
+user:  yeah go ahead i am free for the call
+assistant:  Thank you. What type of property would you like to consider—residential, commercial, or industrial?
+user:  i have a residential property for which i am the sole owner and i need a loan amount of approximately forty four lakhs
+assistant:  Understood: it’s a residential property, you’re the sole owner, and you need approximately forty-four lakh rupees. Are the original property documents available with you?
+user:  yeah the complete version documents are with me
+assistant:  That’s good to know. Are you salaried or self-employed, and does your income come into a bank account or mainly in cash?
+user:  it comes in my bank account
+assistant:  Thank you. Are you salaried or self-employed?
+user:  i am self employed
+assistant:  Understood, you’re self-employed and your income comes into a bank account. What would you estimate the property’s current market value to be?
+user:  i don't know the exact fields but it would be around one core
+assistant:  That’s fine; I’ll note the estimated market value as around one crore rupees. What repayment tenure would you prefer, in years?
+user:  i can do it within four years
+assistant:  Thank you, Tanmay. A senior loan expert will call you shortly with the exact interest rates and further details. Have a good day.
+user:  yeah sure thank you
+assistant: Thank you for your time, Tanmay. Goodbye.

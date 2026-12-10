@@ -1,0 +1,11 @@
+assistant: Hello, am I speaking with Tanmay Bhat
+user:  yeah i'm done by birth
+assistant:  I’m sorry, I didn’t catch that. Are you Tanmay Bhat?
+user:  yeah i'm done my work
+assistant:  I understand. Are you busy right now, or can you speak for a minute?
+user:  yeah i can speak for a minute
+assistant:  Thank you. I’m Rahul, an AI assistant calling on behalf of Aangan Capital. As an existing valued customer, you may have a Loan Against Property offer of up to seventy-five lakh rupees, subject to verification by a loan expert. I’ll ask a few quick questions, starting with the property type: is it a house or flat, a shop or office, or a factory?
+user:  actually i have a property which is an agriculture land does that work
+assistant:  Thank you for clarifying. Agricultural land doesn’t meet the criteria for this specific offer at this time. Thank you for your time, Tanmay. Goodbye.
+user:  yeah okay no problem thank you
+assistant: Thank you, Tanmay. Goodbye.

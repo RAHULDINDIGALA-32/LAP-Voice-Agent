@@ -1,0 +1,24 @@
+assistant: Hello, am I speaking with Tanmay Bhat
+user:  this is tanmay bhat
+assistant:  Thank you, Tanmay. I’m Rahul, an AI assistant calling on behalf of Aangan Capital. As an existing valued customer, you have a Loan Against Property offer of up to seventy-five lakh rupees, subject to verification; do you have a minute for a few quick questions?
+user:  yeah go ahead
+assistant:  Thank you. Is the property residential, such as a house or flat, commercial, such as a shop or office, or industrial, such as a factory?
+user:  yeah the property is commercial property
+assistant:  Understood. Are you the sole owner, or is the property jointly owned?
+user:  yeah i'm the sole owner
+assistant:  Thank you. Do you have the original property documents available?
+user:  yeah i have the complete original documents available
+assistant:  That’s helpful. How much loan amount do you need?
+user:  i'm expecting about fifty lakhs
+assistant:  Understood, fifty lakh rupees. Are you salaried or self-employed, and does your income come into a bank account or mainly in cash?
+user:  yeah actually i'm self employed and the money comes in the bank
+assistant:  Thank you. What would you estimate as the current market value of the property?
+user:  it would be around thirty to forty likes
+assistant: Thanks, I’ve noted an estimated market value of thirty to forty lakh rupees. What repayment tenure would you prefer, in years?
+user:  yeah it could be around
+user:  six to seven years
+assistant:  Understood, six to seven years. Would you prefer six years or seven years?
+user:  to be precise seven years
+assistant:  Thank you, Tanmay. A senior loan expert will call you shortly with the exact interest rates and further details. Have a good day.
+user:  yeah thank you
+assistant: Goodbye, Tanmay.
