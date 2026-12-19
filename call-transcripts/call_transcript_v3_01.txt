@@ -1,0 +1,26 @@
+assistant: Hello, am I speaking with Tammay Bhat
+user: मैं तन्मय, बट ये हिंदी में बात कर सकते हैं क्या?
+assistant: जी तन्मय जी, बिल्कुल। मैं राहुल, आंगन कैपिटल का एआई असिस्टेंट हूँ। आपके लिए पचहत्तर लाख रुपये तक का Loan Against Property ऑफर है; क्या आपके पास कुछ छोटे सवालों के लिए एक मिनट है?
+user:  हां मेरे मेरे पास समय है बता दो
+assistant:  धन्यवाद तन्मय जी। आपकी property residential यानी घर या flat, commercial यानी shop या office, या industrial यानी factory है?
+user:  मेरे पास residential property है एक
+assistant:  ठीक है, residential property नोट कर ली। क्या इस property के आप sole owner हैं या joint owner?
+user:  मैं इसका एक ही owner है sole owner
+assistant:  ठीक है, आप sole owner हैं। क्या इस property के original documents आपके पास उपलब्ध हैं?
+user:  हां virtual documents मेरे पास ही है उस property का
+assistant:  समझ गया, लेकिन इस ऑफर के लिए original property documents जरूरी हैं। क्या original documents आपके पास उपलब्ध हैं?
+user:  हां original documents मेरे पास ही हैं
+assistant:  ठीक है। आपको कितनी loan राशि चाहिए? कृपया exact amount बताइए।
+user:  एक करोड़ का loan चाहिए हो सकता है क्या उतना amount
+assistant:  इस ऑफर में अधिकतम पचहत्तर लाख रुपये तक की राशि उपलब्ध है। क्या आप पचहत्तर लाख रुपये के लिए आगे बढ़ना चाहेंगे?
+user:  ठीक है पचहत्तर लाख fix करो
+assistant:  ठीक है, पचहत्तर लाख रुपये नोट कर लिए। आपका occupation salaried है या self-employed, और आपकी income bank account में आती है या cash में?
+user:  मैं self employed है और income bank account में ही आता है
+assistant:  ठीक है, self-employed और income bank account में आती है। आपकी property की अनुमानित current market value कितनी है?
+user:  लगभग एक करोड़ से ज़्यादा हो सकता है
+assistant:  ठीक है, property की अनुमानित market value एक करोड़ रुपये से अधिक नोट कर ली। आप loan कितने वर्षों में चुकाना चाहेंगे? अवधि तीन से पंद्रह साल के बीच होनी चाहिए।
+user:  मैं पंद्रह साल में कर सकता हूं
+assistant:  ठीक है तन्मय जी, आपकी जानकारी पूरी हो गई है। हमारे senior loan expert आपको जल्द callback करेंगे और exact interest rate समझाएंगे। धन्यवाद, आपका समय देने के लिए। 
+
+user:  ठीक है धन्यवाद
+assistant: धन्यवाद तन्मय जी, नमस्कार।
