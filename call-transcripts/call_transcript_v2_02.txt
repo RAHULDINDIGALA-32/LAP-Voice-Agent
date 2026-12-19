@@ -1,0 +1,15 @@
+assistant: Hello, am I speaking with Tammay Bhat
+user:  yeah this is sanwa
+assistant:  Thank you. When will Tammay Bhat be available for a call?
+user:  yeah i'm available now
+assistant:  Just to confirm, are you Tammay Bhat?
+user:  yeah i am Tanmay Bhat i'm available for the call
+assistant:  Thank you, Tammay. I’m Rahul, an AI assistant calling on behalf of Aangan Capital; as an existing valued customer, you have a pre-approved Loan Against Property offer of up to seventy-five lakh rupees, subject to verification. Do you have a minute for a few quick questions?
+user:  yeah go ahead
+assistant:  Thank you. What type of property would you like to offer as security: a residential house or flat, a commercial shop or office, or an industrial factory?
+user:  actually i have only one property which is a residential property
+assistant:  Understood. Are you the sole owner of this residential property, or is it jointly owned?
+user:  i'm the sole owner but they the property already has a loan on it
+assistant:  I understand. Since there is already a loan on this property, a loan-transfer specialist will contact you shortly. Thank you for your time, Tammay. Goodbye.
+user:  yeah okay thank you
+assistant: Goodbye, Tammay.

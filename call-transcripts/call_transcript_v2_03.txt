@@ -1,0 +1,29 @@
+assistant: Hello, am I speaking with Tammay Bhat
+user:  yeah this is Tanmay Bhat
+assistant:  Thank you, Tammay. I’m Rahul, an AI assistant calling on behalf of Aangan Capital. As an existing valued customer, you may have a pre-approved Loan Against Property offer of up to seventy-five lakh rupees, subject to verification. Do you have a minute for a few quick questions?
+user:  can we do this on the whatsapp
+assistant:  This initial verification is handled by phone, and I can’t move it to WhatsApp. Would you like to continue now, or should I arrange a callback?
+user:  okay you can continue
+assistant:  Thank you. What type of property would you like to offer as security: a house or flat, a shop or office, or a factory?
+user:  i have a residential property
+assistant:  Thank you. Are you the sole owner of this residential property, or is it jointly owned?
+user:  yeah it's a joint one or two
+assistant:  Just to confirm, is the property jointly owned by two people?
+user:  yeah it's jointly owned by approximately five people
+assistant:  Understood. Are the original property documents available with you or the co-owners?
+user:  yeah the documents are with me i can provide further verification
+assistant:  Thank you. How much loan amount do you need, approximately? Please tell me an exact amount in rupees.
+user:  actually it was about forty five lakhs but what about the interest rate and cost increase
+assistant:  I can’t quote the interest rate or costs on this call; the senior loan expert will explain those clearly. I’ve noted your requirement as forty-five lakh rupees. Are you salaried or self-employed, and is your income received through a bank account or mainly in cash?
+user:  yeah i'm self employed and the
+assistant:  Understood, you’re self-employed. Is your income received mainly through a bank account or mainly in cash?
+user:  yeah it's mainly through the bank account
+assistant:  Thank you. What would you roughly estimate as the current market value of the residential property?
+user:  i know the exact but it will be around ten to fifteen lakhs
+assistant:  That’s fine; I’ve noted the estimated market value as around ten to fifteen lakh rupees. What repayment tenure would you prefer, in years?
+user: approximately quite a few years
+assistant:  What exact repayment tenure would you prefer, between three and fifteen years?
+user:  yeah you need a precise number it could be around seven seven years within seven years
+assistant:  Thank you, Tammay. A senior loan expert will call you shortly to confirm the offer and explain the exact interest rates and costs. Thank you for your time.
+user:  yeah okay thank you
+assistant: Thank you, Tammay. Goodbye.

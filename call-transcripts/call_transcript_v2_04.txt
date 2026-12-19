@@ -1,0 +1,7 @@
+assistant: Hello, am I speaking with Tammay Bhat
+user:  hello
+assistant:  Hello, may I confirm that I’m speaking with Tammay Bhat?
+user: one
+assistant: I didn’t quite catch that. Are you Tammay Bhat?
+user: Okay. ना नहीं मैं कन्फर्म बट नहीं। ಮತ್ತೆ ತಮಿಳೂ ಮಾತಾಡೋದು. No.
+assistant: कोई बात नहीं। क्या आप बता सकते हैं कि Tammay Bhat कब उपलब्ध होंगे?
